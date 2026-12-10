@@ -1,22 +1,27 @@
-/* Shared styles for the Scroll Later web pages (privacy policy, support). Plain CSS, no build step. */
+/* Shared styles for the Scroll Later web pages (privacy policy, support). Plain CSS, no build step.
+   Colors follow the app's DESIGN.md: warm night neutrals, jade for links. */
 :root {
-  --bg: #0a0a0b;
-  --surface: #141417;
-  --line: #26262b;
-  --ink: #f4f4f5;
-  --ink-muted: #b4b4bb;
-  --accent: #34d399;
+  --bg: #0b0a08;
+  --surface: #141210;
+  --line: #2e2b28;
+  --ink: #f6f3ed;
+  --ink-muted: #c1bdb7;
+  --accent: #5bd1a5;
+  --mark-glass: #504c48;
+  --mark-cap: #eeebe5;
   color-scheme: dark;
 }
 
 @media (prefers-color-scheme: light) {
   :root {
-    --bg: #ffffff;
-    --surface: #f4f5f4;
-    --line: #e2e4e2;
-    --ink: #111113;
-    --ink-muted: #4b4b52;
-    --accent: #047857;
+    --bg: #fbfaf7;
+    --surface: #f4f1ed;
+    --line: #e1ddd8;
+    --ink: #181613;
+    --ink-muted: #59544f;
+    --accent: #1a7457;
+    --mark-glass: #59544f;
+    --mark-cap: #181613;
     color-scheme: light;
   }
 }
@@ -52,21 +57,29 @@ header.brand a {
   gap: 12px;
   color: var(--ink);
   text-decoration: none;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.08em;
   font-size: 13px;
   text-transform: uppercase;
 }
 
+/* The hourglass logo (assets/brand/logo-mark.svg, cropped to the glass). */
 .mark {
-  width: 36px;
+  width: 27px;
   height: 36px;
-  border-radius: 10px;
-  background: #10b981;
-  display: grid;
-  place-items: center;
-  color: #0a0a0b;
-  font-size: 20px;
+  flex: none;
+}
+
+.mark .glass {
+  fill: none;
+  stroke: var(--mark-glass);
+  stroke-width: 18;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.mark .cap {
+  fill: var(--mark-cap);
 }
 
 h1 {
