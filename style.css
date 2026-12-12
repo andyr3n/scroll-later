@@ -7,8 +7,8 @@
   --ink: #f6f3ed;
   --ink-muted: #c1bdb7;
   --accent: #5bd1a5;
-  --mark-glass: #504c48;
-  --mark-cap: #eeebe5;
+  --mark-glass: #5a5550;
+  --mark-cap: #f6f3ed;
   color-scheme: dark;
 }
 
@@ -63,19 +63,16 @@ header.brand a {
   text-transform: uppercase;
 }
 
-/* The hourglass logo (assets/brand/logo-mark.svg, cropped to the glass). */
+/* The logo (assets/brand/logo-mark.svg): the hero on its hourglass. The glass and the caps
+   follow the theme; the hero keeps its own colors. */
 .mark {
-  width: 27px;
-  height: 36px;
+  width: 34px;
+  height: 48px;
   flex: none;
 }
 
 .mark .glass {
-  fill: none;
   stroke: var(--mark-glass);
-  stroke-width: 18;
-  stroke-linecap: round;
-  stroke-linejoin: round;
 }
 
 .mark .cap {
